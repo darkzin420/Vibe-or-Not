@@ -1,0 +1,5 @@
+{
+  "name": "VibeCheck - Detector de Código AI",
+  "description": "Uma ferramenta que analisa código ou URLs para determinar se foram feitos manualmente por humanos ou 'Vibe Coded' com assistência de IA.",
+  "requestFramePermissions": []
+}
